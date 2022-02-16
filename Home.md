@@ -4,7 +4,7 @@
    - AKIAXTIFM2C7SK5B5WH6
 3. 비밀 액세스 키
    - RVXgSfA2Y+wgQ4fcD0Te/VaZgSgRC8OLBnkUbuDv
-4. pem
+4. eks.pem
 ```
 -----BEGIN RSA PRIVATE KEY-----
 MIIEpgIBAAKCAQEAn8s+ma8WXEwOsv3daq5fAcbWMePTCT+utGL9lvGWOCVu1eRf
