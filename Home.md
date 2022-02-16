@@ -1,13 +1,11 @@
-https://potato-yong.tistory.com/126
-
-액세스 키 ID
-AKIAXTIFM2C7SK5B5WH6
-비밀 액세스 키
-RVXgSfA2Y+wgQ4fcD0Te/VaZgSgRC8OLBnkUbuDv
-비밀 액세스 키 숨기기
-
-pem
-
+1. EKS kubectl 연결 방법
+   1. https://potato-yong.tistory.com/126
+2. 액세스 키 ID
+   - AKIAXTIFM2C7SK5B5WH6
+3. 비밀 액세스 키
+   - RVXgSfA2Y+wgQ4fcD0Te/VaZgSgRC8OLBnkUbuDv
+4. pem
+```
 -----BEGIN RSA PRIVATE KEY-----
 MIIEpgIBAAKCAQEAn8s+ma8WXEwOsv3daq5fAcbWMePTCT+utGL9lvGWOCVu1eRf
 LOsvkG6iIsyF/1TgwacgAeyVT6dC13vXIAdTLJDy9KynQrUJEeoFLOgWjo/bAhfg
@@ -35,3 +33,4 @@ OXeHZsp5AoGBAJRNyj+lFYVVIjACsnwzyfij9x2dQTUvJUoihzMEhvkv/CIIj5n5
 262ef6JC7Up8uipmAr/ZDHVP9yDN6rGG/hYRLLwWexPdsykD+Th0ZQ49wSoq3cGt
 mZdMYuWHjR4VYMLqjcwCcqNnJvZbLRDlT+MzX1QcJSETRdG/LsSb14uH
 -----END RSA PRIVATE KEY-----
+```
