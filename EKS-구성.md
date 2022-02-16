@@ -14,3 +14,7 @@
 3. node ssh 접속 열기
    1. ec2 instance 보안 inbound 규칙 추가
       1. 22번 포트 모든 소스에 대하여 open
+4. name-tcp module loading
+   1. linux extra module pkg install
+
+
