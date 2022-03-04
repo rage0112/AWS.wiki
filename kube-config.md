@@ -1,4 +1,4 @@
-# This file is part of the Ubuntu EKS image.
+`# This file is part of the Ubuntu EKS image.
 #
 # Copyright (C) 2020 Canonical Ltd.
 #
@@ -38,3 +38,4 @@ users:
         - get-token
         - --cluster-name
         - "SRE"
+`
